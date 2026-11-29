@@ -1,0 +1,14 @@
+{
+  "version": "1.1.0",
+  "notes": "Primeira versão com atualização automática. Nomes dos auxiliares, canais liberados por músico, salvar e restaurar o retorno, demonstração e central para Windows. Versão de teste: não use em culto antes do teste de escrita na mesa.",
+  "android": {
+    "url": "https://github.com/contatomatrixcode/meu-retorno-downloads/releases/download/v1.1.0/meu-retorno.apk",
+    "sha256": "6fc4aaca0f6e756c2bcca263d8cc0c4a57de79eb55ea16febacc4d71102db2a5",
+    "size": 53130930
+  },
+  "windows": {
+    "url": "https://github.com/contatomatrixcode/meu-retorno-downloads/releases/download/v1.1.0/meu-retorno-central-windows.zip",
+    "sha256": "d2f1ba5a7c276bae21a07cfbf602c54227bcd500b740228a4b39351153973e35",
+    "size": 13074989
+  }
+}
